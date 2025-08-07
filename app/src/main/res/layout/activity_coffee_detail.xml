@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CoffeeDetailActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/coffeedetailimg"
+                android:layout_width="456dp"
+                android:layout_height="470dp"
+                android:layout_marginTop="36dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/american_classic" />
+
+            <View
+                android:id="@+id/view"
+                android:layout_width="474dp"
+                android:layout_height="125dp"
+                android:layout_marginTop="376dp"
+                android:background="@drawable/gradiasi_detail_coffee"
+                app:layout_constraintBottom_toTopOf="@+id/cardView5"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.0" />
+
+            <TextView
+                android:id="@+id/coffeeDetailLabelNama"
+                android:layout_width="241dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="210dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="American Classic"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                app:layout_constraintEnd_toEndOf="@+id/view"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/view" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView5"
+                android:layout_width="460dp"
+                android:layout_height="407dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="30dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/constraintLayout2"
+                    android:layout_width="match_parent"
+                    android:layout_height="407dp"
+                    android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:id="@+id/textView10"
+                        android:layout_width="107dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:text="Coffe Size"
+                        android:textColor="@color/black"
+                        android:textColorLink="#673AB7"
+                        android:textSize="20sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/cardView8" />
+
+                    <Button
+                        android:id="@+id/button5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="32dp"
+                        android:backgroundTint="@color/Hijau"
+                        android:text="Button"
+                        app:layout_constraintBottom_toTopOf="@+id/textView12"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textView10"
+                        app:layout_constraintVertical_bias="0.473" />
+
+                    <Button
+                        android:id="@+id/button6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="32dp"
+                        android:backgroundTint="#EAEAEA"
+                        android:text="Button"
+                        android:textColor="@color/black"
+                        app:layout_constraintBottom_toBottomOf="@+id/button5"
+                        app:layout_constraintStart_toEndOf="@+id/button5"
+                        app:layout_constraintTop_toTopOf="@+id/button5"
+                        app:layout_constraintVertical_bias="0.0" />
+
+                    <Button
+                        android:id="@+id/button7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="32dp"
+                        android:backgroundTint="#EAEAEA"
+                        android:text="Button"
+                        android:textColor="@android:color/black"
+                        app:layout_constraintBottom_toBottomOf="@+id/button6"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0.02"
+                        app:layout_constraintStart_toEndOf="@+id/button6"
+                        app:layout_constraintTop_toTopOf="@+id/button6"
+                        app:layout_constraintVertical_bias="0.0" />
+
+                    <TextView
+                        android:id="@+id/textView12"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="172dp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:text="About"
+                        android:textSize="20sp"
+                        app:layout_constraintBottom_toTopOf="@+id/textView13"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/textView13"
+                        android:layout_width="374dp"
+                        android:layout_height="56dp"
+                        android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer faucibus orci non maximus fringilla. Curabitur et metus eu nulla mattis lobortis."
+                        app:layout_constraintBottom_toTopOf="@+id/textView25"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0.25"
+                        app:layout_constraintStart_toStartOf="parent" />
+
+                    <Button
+                        android:id="@+id/button8"
+                        android:layout_width="398dp"
+                        android:layout_height="57dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginBottom="36dp"
+                        android:backgroundTint="@color/Hijau"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent" />
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cardView8"
+                        android:layout_width="398dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:background="#EAEAEA"
+                        app:cardCornerRadius="40dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0.485"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="390dp"
+                            android:layout_height="match_parent"
+                            android:backgroundTint="@color/gray"
+                            tools:layout_editor_absoluteX="0dp"
+                            tools:layout_editor_absoluteY="0dp">
+
+                            <ImageView
+                                android:id="@+id/imageView9"
+                                android:layout_width="22dp"
+                                android:layout_height="25dp"
+                                android:layout_marginStart="16dp"
+                                android:layout_marginEnd="6dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/textView15"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintVertical_bias="0.562"
+                                app:srcCompat="@drawable/coffee_bean_solid_72" />
+
+                            <TextView
+                                android:id="@+id/textView15"
+                                android:layout_width="60dp"
+                                android:layout_height="25dp"
+                                android:layout_marginEnd="11dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:text="Coffee"
+                                android:textSize="15sp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/imageView6"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintVertical_bias="0.592" />
+
+                            <TextView
+                                android:id="@+id/textView17"
+                                android:layout_width="11dp"
+                                android:layout_height="57dp"
+                                android:text="|"
+                                android:textColor="#C6C2C2"
+                                android:textSize="40sp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/imageView6"
+                                app:layout_constraintStart_toEndOf="@+id/textView15"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintVertical_bias="0.4" />
+
+                            <TextView
+                                android:id="@+id/textView6"
+                                android:layout_width="84dp"
+                                android:layout_height="25dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:text="Chocolate"
+                                android:textSize="15sp"
+                                app:layout_constraintBottom_toBottomOf="@+id/textView15"
+                                app:layout_constraintEnd_toStartOf="@+id/textView7"
+                                app:layout_constraintTop_toTopOf="@+id/textView15"
+                                app:layout_constraintVertical_bias="0.0" />
+
+                            <ImageView
+                                android:id="@+id/imageView6"
+                                android:layout_width="20dp"
+                                android:layout_height="25dp"
+                                android:layout_marginEnd="3dp"
+                                app:layout_constraintBottom_toBottomOf="@+id/textView6"
+                                app:layout_constraintEnd_toStartOf="@+id/textView6"
+                                app:layout_constraintTop_toTopOf="@+id/textView6"
+                                app:srcCompat="@drawable/droplet_solid_72" />
+
+                            <TextView
+                                android:id="@+id/textView7"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="|"
+                                android:textColor="#C6C2C2"
+                                android:textSize="40sp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintVertical_bias="0.0"
+                                tools:layout_editor_absoluteX="230dp" />
+
+                            <TextView
+                                android:id="@+id/textView8"
+                                android:layout_width="126dp"
+                                android:layout_height="25dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:text="Medium roasted"
+                                android:textSize="15sp"
+                                app:layout_constraintBottom_toBottomOf="@+id/textView6"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintHorizontal_bias="1.0"
+                                app:layout_constraintStart_toEndOf="@+id/imageView7"
+                                app:layout_constraintTop_toTopOf="@+id/textView6"
+                                app:layout_constraintVertical_bias="0.0" />
+
+                            <ImageView
+                                android:id="@+id/imageView7"
+                                android:layout_width="27dp"
+                                android:layout_height="25dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/textView7"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintVertical_bias="0.551"
+                                app:srcCompat="@drawable/hot_solid_72" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/textView18"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="136dp"
+                        android:layout_marginBottom="48dp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:text="Add to cart"
+                        android:textColor="@color/white"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/tv19" />
+
+                    <TextView
+                        android:id="@+id/tv19"
+                        android:layout_width="10dp"
+                        android:layout_height="54dp"
+                        android:layout_marginEnd="44dp"
+                        android:layout_marginBottom="3dp"
+                        android:fontFamily="@font/poppins_light"
+                        android:text="|"
+                        android:textColor="@color/white"
+                        android:textSize="35sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/button8"
+                        app:layout_constraintEnd_toStartOf="@+id/textView24"
+                        app:layout_constraintTop_toTopOf="@+id/button8" />
+
+                    <TextView
+                        android:id="@+id/textView21"
+                        android:layout_width="65dp"
+                        android:layout_height="29dp"
+                        android:layout_marginEnd="24dp"
+                        android:text="5.12"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textView24"
+                        app:layout_constraintEnd_toEndOf="@+id/button8"
+                        app:layout_constraintStart_toEndOf="@+id/textView24"
+                        app:layout_constraintTop_toTopOf="@+id/textView24" />
+
+                    <TextView
+                        android:id="@+id/textView24"
+                        android:layout_width="21dp"
+                        android:layout_height="29dp"
+                        android:layout_marginStart="288dp"
+                        android:text="$"
+                        android:textColor="@android:color/holo_green_light"
+                        android:textSize="24sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/tv19"
+                        app:layout_constraintStart_toStartOf="@+id/button8"
+                        app:layout_constraintTop_toTopOf="@+id/tv19" />
+
+                    <TextView
+                        android:id="@+id/textView25"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginBottom="8dp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:text="Read more"
+                        app:layout_constraintBottom_toTopOf="@+id/button8"
+                        app:layout_constraintStart_toStartOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView6"
+                android:layout_width="111dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="321dp"
+                android:layout_marginTop="394dp"
+                android:layout_marginEnd="36dp"
+                android:layout_marginBottom="57dp"
+                app:barrierAllowsGoneWidgets="false"
+                app:cardBackgroundColor="@color/CoklatAbu"
+                app:cardCornerRadius="40dp"
+                app:chainUseRtl="false"
+                app:layout_constraintBottom_toBottomOf="@+id/view"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/view"
+                app:layout_constraintTop_toTopOf="@+id/coffeedetailimg">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="126dp"
+                    android:layout_height="52dp"
+                    android:layout_marginEnd="92dp">
+
+                    <ImageView
+                        android:id="@+id/imageView8"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="20dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/textView11"
+                        app:layout_constraintHorizontal_bias="0.0"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintVertical_bias="0.764"
+                        app:srcCompat="@drawable/baseline_star_24" />
+
+                    <TextView
+                        android:id="@+id/textView11"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_marginEnd="40dp"
+                        android:text="4,7"
+                        android:textColor="#FFFFFF"
+                        android:textSize="25sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/imageView8"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/imageView8"
+                        app:layout_constraintVertical_bias="0.0" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/tV16"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="64dp"
+                android:layout_marginBottom="48dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="with Coffee"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                app:layout_constraintBottom_toBottomOf="@+id/view"
+                app:layout_constraintEnd_toStartOf="@+id/cardView6"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/coffeeDetailLabelNama"
+                app:layout_constraintVertical_bias="0.955" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView7"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="16dp"
+                app:cardCornerRadius="50dp"
+                app:layout_constraintBottom_toBottomOf="@+id/coffeDetailBTNback"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/coffeDetailBTNback">
+
+                <ImageView
+                    android:id="@+id/imageView10"
+                    android:layout_width="39dp"
+                    android:layout_height="40dp"
+                    android:paddingStart="10dp"
+                    android:paddingTop="10dp"
+                    app:srcCompat="@drawable/heart_regular_24" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/coffeDetailBTNback"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="36dp"
+                app:cardCornerRadius="50dp"
+                app:layout_constraintEnd_toStartOf="@+id/cardView7"
+                app:layout_constraintHorizontal_bias="0.022"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/imageView16"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:srcCompat="@drawable/baseline_chevron_left_24" />
+            </androidx.cardview.widget.CardView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

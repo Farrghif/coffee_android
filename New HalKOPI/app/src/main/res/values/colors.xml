@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="CoklatTua">#372e1d</color>
+    <color name="Hijau">#00522e</color>
+    <color name="CoklatMuda">#d8a971</color>
+    <color name="CoklatSedang">#8C6236</color>
+    <color name="CoklatAbu">#876D53</color>
+    <color name="gray">#F4F4F4</color>
+    <color name="transparan">#00FFFFFF</color>
+</resources>
